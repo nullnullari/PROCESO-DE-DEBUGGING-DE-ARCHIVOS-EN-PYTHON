@@ -1,0 +1,2 @@
+# PROCESO DE DEBBUGING EN ARCHIVOS DE PYTHON
+Lo que se hara en este ejercicio es generar un archivo Notebook de Python que contenga el codigo fuente de varios ejercicios aplicados a los conceptos vistos ademas de aplicar un ejemplo de un archivo que NO existe
